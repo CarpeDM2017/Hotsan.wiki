@@ -19,7 +19,7 @@
 
 `git config --global user.email`
 
-설정들은 *git config --list* 를 입력하시면 다 볼 수 있습니다. 
+설정들은 `git config --list` 를 입력하시면 다 볼 수 있습니다. 
 
 ### 3.이제 Repository에서 내용을 긁어올겁니다. 
 
@@ -31,6 +31,10 @@
 ### 4. 깃 명령어들은 [이곳](https://git-scm.com/docs)에서 공부하실 수 있습니다!
 
 꼭 필요한 명령어는 `add`, `status`, `commit`, `push`, `pull`
+
 커밋이 꼬이는 경우 유용하게 사용할 수 있는 명령어들은 `stash`, `rebase`, `reset`
-버전 및 브랜치 관리에 필요한 명령어들은 `merge`, `branch`, `checkout`, `fetch` 등이 있습니다.
+
+버전 및 브랜치 관리에 필요한 명령어들은 `merge`, `branch`, `checkout`, `fetch` 
+
+등이 있습니다.
 
